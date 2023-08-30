@@ -1,5 +1,3 @@
-# How to create new extension
-
 ## Structure
 
 Here is the structure of osmium.
