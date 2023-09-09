@@ -1,6 +1,6 @@
-Libs : '@osmium-libs/{lib}'  
-Packages : '@osmium-packages/{package}'  
-Toolchains : 'osmium-{toolchain}-toolchain'  
-Toolchain-extension : "@{toolchain}/{extension}'  
-Toolchain-extension-core : "@{toolchain}/{extension}-core"  
-Toolchain-extension-client : "@{toolchain}/{extension}-extension'  
+Libs : `@osmium-libs/{lib}`  
+Packages : `@osmium-packages/{package}`  
+Toolchains : `@osmium-toolchains/{toolchain}`  
+Toolchain-extension : `@osmium-toolchains/{toolchain}-{extension}`  
+Toolchain-extension-core : `@osmium-toolchains/{toolchain}-{extension}-core`  
+Toolchain-extension-client : `@osmium-toolchains/{toolchain}-{extension}-extension`
